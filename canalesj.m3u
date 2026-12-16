@@ -19,8 +19,6 @@ https://stream.haislin.com/ahoratv/index.m3u8
 #EXTINF:-1  tvg-logo="https://flagdownload.com/wp-content/uploads/Flag_of_Dominican_Republic_Flat_Round_Corner-2048x2048.png",CANAL 4
 https://cdn.protvradiostream.com/canal4rd-1/ngrp:canal4rd-1_all/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://flagdownload.com/wp-content/uploads/Flag_of_Dominican_Republic_Flat_Round_Corner-2048x2048.png",AION TV
-https://edge.essastream.com/aiontelevision/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1 tvg-logo="https://flagdownload.com/wp-content/uploads/Flag_of_Dominican_Republic_Flat_Round_Corner-2048x2048.png",ALCARRIZO TV
 https://5790d294af2dc.streamlock.net/alcarrizostv/alcarrizostv/chunklist_w253130564.m3u8
