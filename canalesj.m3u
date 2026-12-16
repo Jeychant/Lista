@@ -38,14 +38,8 @@ https://videostream.shockmedia.com.ar/hls/banivision/banivision.m3u8
 #EXTINF:-1 tvg-logo="https://flagdownload.com/wp-content/uploads/Flag_of_Dominican_Republic_Flat_Round_Corner-2048x2048.png",BEBETO TV
 https://edge.essastream.com/bebetotelevision/tracks-v1a1/mono.m3u8
 
-#EXTINF:-1 tvg-logo="https://flagdownload.com/wp-content/uploads/Flag_of_Dominican_Republic_Flat_Round_Corner-2048x2048.png",Telecentro
-http://190.122.104.210:5080/LiveApp/streams/tcentro.m3u8
-
 #EXTINF:-1 tvg-logo="https://flagdownload.com/wp-content/uploads/Flag_of_Dominican_Republic_Flat_Round_Corner-2048x2048.png",BONCHES LATINOS TV
 https://5790d294af2dc.streamlock.net/latinostv/latinostv/chunklist_w593070234.m3u8
-
-#EXTINF:-1 tvg-logo="https://flagdownload.com/wp-content/uploads/Flag_of_Dominican_Republic_Flat_Round_Corner-2048x2048.png",Digital15
-http://190.122.104.210:5080/LiveApp/streams/Di15.m3u8
 
 #EXTINF:-1 tvg-logo="https://flagdownload.com/wp-content/uploads/Flag_of_Dominican_Republic_Flat_Round_Corner-2048x2048.png",CAMU TV
 https://live20.bozztv.com/akamaissh101/ssh101/camutv/chunks.m3u8
